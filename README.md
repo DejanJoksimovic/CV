@@ -1,308 +1,140 @@
 # Dejan Joksimovic
-
-### Engineering & Delivery Leadership | Squad Lead | Technical Discipline Lead | Senior Consultant
+### Software Engineering | Technical Leadership | SRE & Production Operations
+**Senior Consultant · Squad Lead · Team Lead · JavaScript & TypeScript Discipline Lead**
 
 - Email: [joksimovic_d@yahoo.com](mailto:joksimovic_d@yahoo.com)
 - [LinkedIn](https://www.linkedin.com/in/dejan-joksimovi%C4%87-60a95782/)
 - [GitHub](https://github.com/DejanJoksimovic)
 
----
+## Professional Profile
+Senior software engineering consultant and technical leader with over 13 years of professional experience and engineering leadership responsibilities since 2020. Experienced in enterprise software development, frontend and backend architecture, technical consultancy, squad leadership, cloud environments and Site Reliability Engineering (SRE) practices.
 
-## Professional Summary
+Combines hands-on engineering with cross-team dependency management, release support, production monitoring and incident response. Experienced in enterprise authentication and authorization, including OAuth 2.0, OpenID Connect (OIDC) and Single Sign-On (SSO).
 
-Engineering and delivery leader with over 13 years of professional experience in software engineering and leadership responsibilities dating back to 2020, encompassing team leadership, squad management, line management, technical consultancy and engineering discipline leadership.
-
-Currently operating as a Team Lead and Squad Lead within a complex enterprise insurance platform, leading a large engineering squad, coordinating cross-team communication and managing daily operational reporting.
-
-Combines engineering leadership and delivery coordination with a strong technical background in enterprise software architecture, scalable web applications, backend services, system integrations, CI/CD pipelines and production operations.
-
-Experienced in supporting engineering execution throughout the software development lifecycle, facilitating collaboration between teams, resolving technical challenges and providing visibility into engineering activities.
-
-Committed to engineering excellence, continuous improvement, team autonomy, sustainable delivery practices and the professional development of engineering teams.
-
-## Leadership & Delivery Highlights
-
-- **13+ years** of professional software engineering experience.
-- **Leadership experience since 2020**, including team leadership, technical leadership and line management.
-- **Team Lead and Squad Lead** within a large enterprise engineering environment.
-- **Cross-team delivery coordination** and daily operational reporting.
-- **JavaScript & TypeScript Discipline Lead** at Endava.
-- Experience across enterprise insurance, digital experience, streaming and public-sector platforms.
-- Experience with CI/CD pipelines, deployment environments, production support and incident response.
-- Founder and leader of the Endava Serbia Frontend Engineering Community.
-- Experienced technical speaker, trainer, mentor and interviewer.
+Applies functional and object-oriented programming principles, with specialization in JavaScript and TypeScript and additional professional experience in Java and C#. Builds business and domain knowledge on each engagement to align technical decisions with business needs. Uses AI-assisted development tools, including Claude Code, GitHub Copilot and Atlassian Rovo (Jira), alongside mentoring, lecturing and engineering community leadership.
 
 ## Core Competencies
-
-| Area | Expertise |
-|---|---|
-| Delivery Management | Engineering Delivery Coordination, SDLC, Squad Leadership, Operational Reporting |
-| Engineering Leadership | Team Management, Technical Leadership, Line Management, Discipline Leadership |
-| Cross-Team Collaboration | Inter-Team Communication, Engineering Alignment, Technical Coordination |
-| Operational Governance | Daily Reporting, Delivery Visibility, Production Support, Incident Response |
-| Engineering Excellence | Technical Standards, Software Quality, Maintainability, Engineering Best Practices |
-| DevOps & Release Engineering | CI/CD, Azure DevOps, Jenkins, Deployment Environments, Pipeline Troubleshooting |
-| Software Architecture | Enterprise Applications, Microfrontends, Monorepos, Backend Services, System Integrations |
-| People Development | Mentoring, Coaching, Technical Interviewing, Training, Capability Development |
-| Continuous Improvement | Engineering Enablement, Knowledge Sharing, Community Leadership, Developer Productivity |
-
----
+- **Software engineering & architecture:** Enterprise applications, frontend and backend engineering, microfrontends, monorepos, functional and object-oriented programming, technical consultancy, REST APIs and integrations, authentication and authorization, software quality.
+- **Engineering & delivery leadership:** Squad and team leadership, cross-team collaboration and dependency management, engineering coordination, delivery support, stakeholder communication, operational reporting, line management and SDLC.
+- **SRE, cloud & production operations:** Monitoring, observability, incident response, release support, on-call support, CI/CD, deployment troubleshooting and environment management.
+- **Business & domain knowledge:** Acquiring project-specific business knowledge and understanding business requirements and workflows in support of engineering decisions.
+- **AI-assisted engineering:** Claude Code, GitHub Copilot, Atlassian Rovo (Jira), AI-supported development and technical problem-solving.
+- **Capability development:** Discipline leadership, mentoring, coaching, technical interviewing, competency assessment, lecturing, professional training and knowledge sharing.
 
 ## Professional Experience
-
-### ENDAVA
-
-**JavaScript Development Senior Consultant**  
+### ENDAVA — Software Development — Senior Consultant
 *March 2024 – Present*
+#### Enterprise Insurance Platform | Squad Lead · Team Lead · Senior Software Engineering Consultant
+**Business domain:** Insurance; developing knowledge of insurance business processes and enterprise platform requirements.
+##### Engineering Leadership & Delivery
+- Lead a squad of approximately 12 people, combining hands-on engineering, technical leadership and day-to-day team coordination.
+- Facilitate cross-team collaboration and coordinate technical and delivery dependencies.
+- Coordinate engineering activities, maintain communication with other teams and prepare daily operational reports on progress, dependencies and operational status.
+- Promote engineering collaboration, knowledge sharing and technical best practices.
+##### Software Engineering & Technical Consultancy
+- Provide technical consultancy across React, TypeScript, Node.js and NestJS; specialize in scalable microfrontend architecture and enterprise applications.
+- Contribute to frontend and backend development in a distributed enterprise environment.
+- Work on authentication and authorization mechanisms, including OAuth 2.0, OIDC and SSO integrations.
+- Apply functional and object-oriented programming principles and support technical problem-solving and architectural discussions.
+- Use Claude Code, GitHub Copilot and Atlassian Rovo (Jira) to support engineering work.
+##### SRE, Release & Production Operations
+- Participate in SRE activities alongside development and engineering leadership responsibilities.
+- Support production releases, deployment troubleshooting and resolution of release-related incidents.
+- Monitor application and production environments using Datadog; participate in on-call support and incident response using PagerDuty.
+- Work with Argo CD to support deployment and operational activities.
+- Maintain and troubleshoot Azure DevOps environments, configurations and CI/CD pipelines; work with Google Cloud Platform services.
+- Collaborate with engineering teams to investigate operational issues and support application reliability and stability.
+**Technologies & tools:** TypeScript, JavaScript, React, Node.js, NestJS, Nx, Jest, OAuth 2.0, OIDC, SSO, Azure DevOps, GCP, GCP Secret Manager, Argo CD, Datadog, PagerDuty, Claude Code, GitHub Copilot, Atlassian Rovo.
 
-**JavaScript & TypeScript Discipline Lead**  
-*February 2025 – Present*
+### ENDAVA — JavaScript & TypeScript Discipline Lead
+*February 2025 – Present · Concurrent responsibility*
+- Lead the discipline, supporting engineering capability development and professional growth.
+- Promote modern engineering practices, technical excellence and collaboration across frontend, backend and full-stack engineering.
+- Provide mentoring, coaching and guidance; support technical interviewing and competency assessment.
+- Encourage knowledge sharing and continuous professional development.
 
-**Current Project Responsibilities:** Team Lead, Squad Lead, Technical Consultant
+### ENDAVA — Asset Management Platform
+*March 2024 – June 2024 · Senior Software Engineering Consultant*
+**Business domain:** Asset and field service management; acquired knowledge of the business context and software requirements.
+- Provided senior engineering consultancy for enterprise field service management software.
+- Contributed to frontend architecture, development, third-party library integrations and software maintainability.
+**Technologies:** TypeScript, React, Jest.
 
-#### Enterprise Insurance Platform
+### UNITED.CLOUD — Senior JavaScript Developer
+*April 2023 – March 2024 · TV & Streaming Platform*
+**Business domain:** Digital television and consumer streaming services.
+- Developed domain knowledge of the streaming product and its business requirements.
+- Provided senior engineering expertise and technical leadership; contributed to development, maintenance and technical problem-solving.
+- Supported engineering collaboration, technical guidance, knowledge sharing and technical interviewing in a CI/CD-enabled environment.
+**Technologies:** JavaScript, Vue.js, Vuex, Jest, Jenkins.
 
-*2024 – Present*
-
-Complex enterprise insurance software ecosystem involving scalable frontend applications, backend services, microfrontend architecture, system integrations and cloud-based deployment environments.
-
-##### Squad Leadership & Delivery Coordination
-
-- Lead a squad of approximately 12 people, combining team management, engineering coordination and technical leadership responsibilities.
-- Coordinate day-to-day engineering activities and support the squad's delivery objectives.
-- Manage cross-team communication, facilitating alignment and collaboration between engineering teams.
-- Prepare and manage daily team reports, providing visibility into engineering progress, team activities and operational status.
-- Act as a central point of coordination between the squad and other engineering teams.
-- Support the identification and resolution of technical and operational blockers affecting engineering execution.
-- Facilitate technical collaboration and knowledge sharing across team boundaries.
-- Provide guidance to team members, supporting professional development, technical decision-making and independent problem-solving.
-- Balance engineering delivery requirements with technical quality, maintainability and architectural considerations.
-
-##### Technical Leadership & Architecture
-
-- Provide senior technical consultancy across React, TypeScript and NestJS-based enterprise applications.
-- Specialize in scalable React microfrontend architectures and Nx-based development environments.
-- Support architectural decisions, technical alignment and engineering best practices.
-- Provide technical guidance on complex software development and integration challenges.
-- Contribute to the development and maintenance of enterprise software systems.
-- Support engineering quality through testing, maintainability and modern software development practices.
-
-##### DevOps, Release Engineering & Production Operations
-
-- Maintain and troubleshoot Azure DevOps environments and CI/CD pipelines.
-- Support deployment processes, pipeline configuration and resolution of deployment-related issues.
-- Contribute to release readiness by addressing technical and environmental blockers.
-- Participate in production support and incident response through PagerDuty on-call responsibilities.
-- Support collaboration between engineering and operational activities throughout the software development lifecycle.
-- Utilize modern AI-assisted development tools to support engineering productivity.
-
-**Technical Environment:** TypeScript, JavaScript, React, Node.js, NestJS, Nx, Jest, Microfrontend Architecture, Azure DevOps, CI/CD, PagerDuty, Claude Code, GitHub Copilot.
-
-#### JavaScript & TypeScript Discipline Leadership
-
-*February 2025 – Present*
-
-- Lead the JavaScript and TypeScript technical discipline.
-- Support engineering capability development and professional growth.
-- Promote technical excellence, engineering standards and modern development practices.
-- Provide technical mentoring, consultancy and guidance to software engineers.
-- Support technical interviewing and assessment of engineering competencies.
-- Facilitate knowledge sharing and collaboration across engineering teams.
-- Lead engineering community initiatives and professional development activities.
-- Organize and deliver technical presentations, workshops and knowledge-sharing sessions.
-
-#### Asset Management Platform
-
-*March 2024 – June 2024*
-
-Enterprise field service management software for asset-intensive industries.
-
-- Provided senior software engineering and technical consultancy.
-- Contributed to enterprise application development and maintenance.
-- Supported integration with third-party and custom software libraries.
-- Collaborated with engineering teams to resolve technical challenges.
-
-**Technical Environment:** TypeScript, React, Jest, Third-party Integrations.
-
----
-
-### UNITED.CLOUD
-
-**Senior JavaScript Developer**  
-*April 2023 – March 2024*
-
-#### TV & Streaming Platform
-
-Consumer-facing digital streaming service.
-
-- Provided technical leadership and senior engineering expertise within a product development environment.
-- Supported engineering execution, application development and maintenance.
-- Provided technical guidance and facilitated collaboration within the development team.
-- Contributed to technical decision-making and software quality.
-- Worked within a CI/CD-enabled engineering environment.
-- Participated in technical interviewing and engineering capability assessment.
-- Contributed to internal technical knowledge-sharing initiatives.
-
-**Technical Environment:** JavaScript, Vue.js, Vuex, Jest, Jenkins.
-
----
-
-### ENDAVA
-
-**Senior Frontend Developer**  
+### ENDAVA — Senior Frontend Developer
 *June 2017 – April 2023*
-
-**Additional Responsibilities:** Team Lead, Technical Lead, Line Manager
-
-#### Digital Experience – Enterprise Product Integrations
-
-*2022 – 2023*
-
-Development of plugins and integrations connecting customer products with external enterprise systems and APIs.
-
+#### Digital Experience — Product Integrations | 2022–2023
+**Business domain:** Digital products and external integrations; acquired knowledge of product requirements and integration context.
 - Combined senior engineering responsibilities with technical leadership and line management.
-- Provided technical direction and guidance to software engineers.
-- Supported engineering coordination and execution across product integration activities.
-- Contributed to the design and implementation of complex external API integrations.
-- Supported team members through mentoring, technical guidance and professional development.
-- Promoted engineering quality, maintainability and effective collaboration.
+- Developed product plugins and external API integrations; provided technical consultancy, mentoring and engineering guidance.
+#### Digital Experience — Web Applications | 2018–2022
+**Business domain:** Enterprise web applications; developed knowledge of project-specific business requirements.
+- Assumed team leadership responsibilities from 2020 alongside hands-on development.
+- Supported engineering coordination, technical decision-making, collaboration and mentoring.
+- Developed and maintained enterprise web applications and REST API integrations.
+#### Digital Experience — Enterprise Applications | 2017–2018
+**Business domain:** Enterprise applications; acquired knowledge of the business context and application requirements.
+- Developed enterprise applications, features and REST API integrations; contributed to maintenance and technical problem-solving.
+**Technologies:** JavaScript, TypeScript, React, Redux, Jest, MobX, Java, Adobe Experience Manager (AEM), SQL.
 
-**Technical Environment:** JavaScript, TypeScript, React, Redux, Jest, MobX, Redux Saga, Google Apps Script, Java, External APIs.
-
-#### Digital Experience – Web Applications
-
-*2018 – 2022 | Team Leadership from 2020*
-
-Development and maintenance of web applications and enterprise digital experiences.
-
-- Assumed team leadership responsibilities alongside senior software engineering activities.
-- Supported the coordination of engineering activities and technical execution.
-- Provided technical guidance and mentoring to software developers.
-- Supported application development, maintenance and integration with backend services.
-- Promoted engineering best practices and maintainable software architecture.
-- Contributed to technical problem-solving and resolution of engineering challenges.
-- Supported knowledge sharing and professional development within the team.
-
-**Technical Environment:** JavaScript, React, Redux, Jest, REST APIs.
-
-#### Digital Experience – Enterprise Applications
-
-*2017 – 2018*
-
-- Developed and maintained enterprise software applications.
-- Contributed to enterprise application integrations and feature development.
-- Supported technical problem-solving within complex enterprise technology ecosystems.
-
-**Technical Environment:** JavaScript, Adobe Experience Manager (AEM), Java, SQL.
-
----
-
-### SAGA
-
-**Frontend Developer**  
+### SAGA — Frontend Developer
 *May 2013 – June 2017*
+**Business domain:** Public administration, employment, pensions and customs; acquired domain knowledge across the respective projects.
+- Developed enterprise and public-sector systems for the National Agency for Employment, State Pension Fund and New Transit Customs System.
+- Contributed to application development, database integration and enterprise system integrations.
+- Gained professional experience across JavaScript, Java and .NET technologies.
+**Technologies:** JavaScript, React, Redux, Java, Oracle ADF, Oracle Database, .NET, C#, Microsoft SQL Server.
 
-Worked on enterprise and public-sector software systems, establishing a broad technical foundation across application development, enterprise integrations, backend technologies and databases.
-
-#### Selected Projects
-
-- **National Agency for Employment (2016 – 2017):** Web application development and REST API integration.
-- **State Pension Fund (2015 – 2016):** Enterprise application development and database integration.
-- **New Transit Customs System (2013 – 2014):** Enterprise application development and system integration.
-
-**Technical Environment:** JavaScript, React, Redux, Java, Oracle ADF, Oracle Database, .NET, C#, Microsoft SQL Server.
-
----
-
-## Engineering Leadership & Community Development
-
-### Founder & Leader – Endava Serbia Frontend Engineering Community
-
+## Engineering Leadership & Community
+### Founder & Leader — Endava Serbia AI Supported Development JS Community
 *2020 – 2023 | 2024 – Present*
-
-- Founded and led an internal frontend engineering community.
-- Established a platform for cross-team engineering collaboration and knowledge sharing.
-- Organized technical meetups, presentations and professional development initiatives.
-- Promoted engineering excellence and modern software development practices.
-- Encouraged collaboration and professional development beyond individual project teams.
-- Supported the development of an engineering culture focused on continuous learning and improvement.
-
-### People Leadership & Capability Development
-
-- Leadership and coordination of large engineering teams.
-- Line management and professional development support.
-- Technical mentoring and coaching.
-- Engineering capability development.
-- Technical interviewing and assessment.
-- Supporting engineers in developing autonomy and technical problem-solving capabilities.
-- Facilitating collaboration and knowledge sharing across engineering teams.
-
----
+*Formerly Endava Serbia JS Community; renamed in December 2026.*
+- Founded and led an internal engineering community covering frontend, backend and full-stack development across the JavaScript and TypeScript ecosystem.
+- Organized technical meetups, presentations and knowledge-sharing initiatives.
+- Promoted engineering excellence, modern development practices, continuous learning, cross-team collaboration and mentoring.
 
 ## Technical Expertise
+- **Programming languages:** JavaScript, TypeScript, Java, C#, SQL.
+- **Programming paradigms:** Functional Programming (FP), Object-Oriented Programming (OOP).
+- **Frontend engineering:** React, Vue.js, Redux, Vuex, MobX.
+- **Backend engineering:** Node.js, NestJS, Java, .NET, REST APIs.
+- **Architecture:** Microfrontends, monorepos, Nx, scalable enterprise applications, system integrations.
+- **Application security & identity:** Authentication, authorization, OAuth 2.0, OpenID Connect (OIDC), Single Sign-On (SSO).
+- **Cloud platforms & services:** Google Cloud Platform (GCP), GCP Secret Manager.
+- **CI/CD & deployments:** Azure DevOps, Jenkins, Argo CD.
+- **Monitoring & observability:** Datadog.
+- **SRE & production operations:** PagerDuty, incident response, on-call support, release support, production troubleshooting.
+- **Software quality:** Jest, engineering best practices.
+- **Databases:** Oracle Database, Microsoft SQL Server.
+- **AI-assisted development:** Claude Code, GitHub Copilot, Atlassian Rovo (Jira).
 
-| Category | Technologies & Expertise |
-|---|---|
-| Software Architecture | Enterprise Applications, Microfrontends, Monorepos, Nx, Scalable Web Applications, Enterprise Integrations |
-| Backend & Integrations | Node.js, NestJS, REST APIs, .NET, External API Integrations |
-| Frontend Engineering | React, Vue.js, Redux, MobX, Vuex |
-| DevOps & CI/CD | Azure DevOps, Jenkins, CI/CD Pipelines, Deployment Environment Management |
-| Software Quality | Jest, Unit Testing, Engineering Standards, Maintainability |
-| Production Operations | PagerDuty, Production Support, Incident Response, Troubleshooting |
-| Programming Languages | JavaScript, TypeScript, Python, Java, C#, SQL |
-| Databases | Oracle Database, Microsoft SQL Server |
-| Engineering Productivity | Claude Code, GitHub Copilot, AI-Assisted Development |
+## Public Speaking, Lecturing & Training
+- **2026** — Web Security Foundations for Developers — Endava Internal Meetup.
+- **2024** — Scalable React Applications — [Faculty of Organizational Sciences](https://fon.bg.ac.rs/).
+- **2024** — React Router — [Heapcon](https://heapcon.io/2024/speakers/dejan-joksimovic) and Endava Adriatic Connect IT Meetup.
+- **2023** — Vue.js Router — United.Cloud Meetup.
+- **2022** — React Optimizations — [CODEstantine 6](https://codestantine.com/dejan-joksimovic/); React Training — [FMI](https://fmi.rs/).
+- **2020** — Frontend Development Using Fake APIs — Endava DevWeek.
+- **2016** — Oracle ADF Training for Client-Side Developers.
 
----
-
-## Public Speaking & Engineering Evangelism
-
-Experienced technical speaker and trainer contributing to engineering conferences, universities, professional communities and internal engineering development initiatives.
-
-| Date | Presentation | Event |
-|---|---|---|
-| March 2026 | Web Security Foundations for Developers | Endava Internal Meetup |
-| November 2024 | Scalable React Applications | [Faculty of Organizational Sciences](https://fon.bg.ac.rs/) – Endava Guest Speaker |
-| November 2024 | React Router – Handling Route Data Using a Stateless Protocol | [Heapcon 2024](https://heapcon.io/2024/speakers/dejan-joksimovic) |
-| March 2024 | React Router – Handling Route Data Using a Stateless Protocol | Endava Adriatic – Connect IT Meetup |
-| December 2023 | Vue.js Router – How to Maintain State Between Pages | United.Cloud Meetup |
-| May 2022 | Introduction to React Optimizations | [CODEstantine 6](https://codestantine.com/dejan-joksimovic/) |
-| March 2020 | How to Boost Your Frontend Development Using Fake APIs | Endava DevWeek |
-
-### Technical Training
-
-- **React Trainer (2022):** Delivered React training for the [Forum of Young Disabled People (FMI)](https://fmi.rs/).
-- **Oracle ADF Trainer (2016):** Delivered technical training for client-side software developers.
-
----
-
-## Continuing Professional Development
-
-**Artificial Intelligence & AI Engineering**  
-*August 2026 – Present*
-
-Ongoing professional development in Python, Machine Learning, Deep Learning and AI Engineering, with an interest in applying emerging technologies to enterprise software solutions and engineering productivity.
-
-## Education
-
-### Faculty of Organizational Sciences
-
-*2007 – 2013*
-
-Bachelor's Degree with Honours – Information Systems and Technologies
-
-### Electrotechnical High School "Nikola Tesla"
-
-*2003 – 2007*
-
-Information Technology Technician
+## Education & Professional Development
+### Faculty of Organizational Sciences | 2007–2013
+Bachelor’s Degree with Honours — Information Systems and Technologies.
+### Electrotechnical High School Nikola Tesla | 2003–2007
+Information Technology Technician.
+### AI Engineering — Ongoing Professional Development | August 2026 – Present
+Python, NumPy, Pandas, data analysis, preprocessing and visualization, supervised and unsupervised machine learning, regression, classification, clustering, model evaluation and optimization, neural networks, deep learning fundamentals, PyTorch and neural network training.
 
 ## Languages
-
-- **English:** Fluent
-- **Serbian:** Native
+Serbian (native), English (fluent).
 
 ## Professional Recommendations
-
-- [Vladimir Sivacki – Head of Software Development at Endava](https://github.com/DejanJoksimovic/CV/raw/master/Recommendation%20from%20Vladimir%20Sivacki%20-%20ENDAVA.pdf)
-- [Dan Balescu – Engineering Manager at Adobe](https://github.com/DejanJoksimovic/CV/raw/master/Recommandation%20from%20Dan%20Balescu%20-%20ADOBE.pdf)
+- [Vladimir Sivacki — Head of Software Development, Endava](https://github.com/DejanJoksimovic/CV/raw/master/Recommendation%20from%20Vladimir%20Sivacki%20-%20ENDAVA.pdf)
+- [Dan Balescu — Engineering Manager, Adobe](https://github.com/DejanJoksimovic/CV/raw/master/Recommandation%20from%20Dan%20Balescu%20-%20ADOBE.pdf)
