@@ -9,7 +9,7 @@
 * Insurance: *2024 / up to date*
     - Desc: Insurance software
     - Role: Dev, `React MFE Specialist` (React and Nest JS consultant), team lead, pager duty alert shifts, environment maintainer working on azure devops (pipelines, configurations and fixing issues), release management and deployments
-    - Tech: `TypeScript, React, Jest, Claude Code, Copilot, Python`, NestJS, nx, microfrontend architecture, azureDevops, Datadog, ArgoCD, Claude Code, Github Copilot
+    - Tech: `TypeScript, React, Jest, Claude Code, Github Copilot, Python`, NestJS, nx, microfrontend architecture, azureDevops, Datadog, ArgoCD
 
 * Asset industry: *March 2024 / Jun 2024*
     - Desc: Field service management for asset-intensive industries
