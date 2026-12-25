@@ -130,7 +130,17 @@ Bachelor’s Degree with Honours — Information Systems and Technologies.
 ### Electrotechnical High School Nikola Tesla | 2003–2007
 Information Technology Technician.
 ### AI Engineering — Ongoing Professional Development | August 2026 – Present
-Python, NumPy, Pandas, data analysis, preprocessing and visualization, supervised and unsupervised machine learning, regression, classification, clustering, model evaluation and optimization, neural networks, deep learning fundamentals, PyTorch and neural network training.
+**Current foundations:** Python, REST APIs, JSON, neural networks and deep learning fundamentals.
+
+**Current learning focus — AI agent development:**
+
+- Large language models (LLMs), prompt engineering and structured outputs
+- LLM APIs and SDKs, function calling and tool integration
+- Agent workflows, orchestration, state and memory
+- Embeddings, vector databases and retrieval-augmented generation (RAG)
+- Agent frameworks and protocols: OpenAI Agents SDK, LangGraph and Model Context Protocol (MCP)
+- Agent evaluation, observability, guardrails and human-in-the-loop workflows
+
 
 ## Languages
 Serbian (native), English (fluent).
